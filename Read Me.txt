@@ -1,0 +1,2 @@
+This application is designed to assist volunteers facilitating a silent charity auction. I made for our school's FFA auction, but it is free to share.
+
